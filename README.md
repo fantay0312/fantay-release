@@ -25,4 +25,6 @@ Fantay 是一个原生桌面 AI 智能体工作区。这个仓库只发布安装
 
 应用在「设置 → 关于」检查更新，更新渠道可选 TokenToSea 或 GitHub，默认按网络所在地区自动选择。更新优先下载增量包，只取两个版本之间变化的部分。
 
-其余文件供应用内更新使用，不需要手动下载：`*.bundle.tar.zst` 是完整更新包，`*.patch.tar.zst` 是增量包，`*.tree.json` 是文件清单，`update-<系统>.json` 与 `.sig` 是带签名的更新说明。
+其余文件供应用内更新使用，不需要手动下载：`*.bundle.tar.gz` 是完整更新包，`*.patch.tar.gz` 是增量包，`*.tree.json` 是文件清单，`update-<系统>.json` 与 `.sig` 是带签名的更新说明。
+
+Linux 版解压后运行 `fantay-rust/install.sh`，会装到 `~/.local/lib/fantay-rust` 并加入应用菜单；需要 WebKitGTK 4.1 与 GTK 3（Ubuntu 22.04 及以上）。
